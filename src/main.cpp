@@ -92,6 +92,15 @@ int main ()
 	WriteCell(3, 4, currentGeneration, true);
 	WriteCell(2, 3, currentGeneration, true);
 
+	WriteCell(40, 10, currentGeneration, true);
+	WriteCell(40, 11, currentGeneration, true);
+	WriteCell(41, 10, currentGeneration, true);
+	WriteCell(41, 11, currentGeneration, true);
+
+	WriteCell(70, 70, currentGeneration, true);
+	WriteCell(70, 71, currentGeneration, true);
+	WriteCell(70, 72, currentGeneration, true);
+
 	// game loop
 	while (!WindowShouldClose())		// run the loop until the user presses ESCAPE or presses the Close button on the window
 	{
